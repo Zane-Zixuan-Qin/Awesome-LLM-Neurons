@@ -1,0 +1,216 @@
+2501.01587	Physics-informed PDE solver
+2501.05078	Attention block attribution leaves MLP transformations untouched.
+2501.12602	Domain routing for speech recognition.
+2501.16383	Quantizes the attention KV cache only.
+2502.02789	Prefill token selection mentions MLP latency as motivation.
+2502.06037	Compares time-series forecasting backbones.
+2502.10001	Embedded BERT design mentions streamlined blocks without FFN analysis.
+2503.04144	Person retrieval with separate adapters placed alongside MLPs.
+2503.09850	Tabular prediction using sparse attention.
+2504.02263	Expert-parallel serving and placement of attention and FFN workloads.
+2504.04196	Image-only ViT domain generalization
+2504.09528	Captioning with an external tag-to-vision projection module.
+2504.09925	Multimodal architecture uses MLP projectors as a baseline.
+2504.14126	LLM-assisted hyperparameter tuning for generic networks
+2504.18562	Wildfire prediction from tabular features.
+2505.03648	Oscillator hardware, with language model adaptation as an analogy.
+2505.05794	Photonic computing hardware overview.
+2505.07896	LLM-assisted motor neuron transcriptomics
+2505.24360	Flux image diffusion model activations
+2506.10627	An external MLP classifier detects tutor mistakes.
+2506.15947	Power optimization in aerial networks using an RL actor
+2506.16419	Compares expert router designs, including an MLP gate.
+2506.21682	MLPs as graph prediction baselines.
+2506.21712	Speaker identification in speech encoders.
+2507.02103	General continual learning survey.
+2507.02264	Decoding animal brain activity
+2507.03122	Federated clinical coding with MLP classification heads.
+2507.09139	Pose estimation with an external multimodal connector.
+2507.10560	MNIST and CIFAR activation function tests
+2507.15551	Ranking architecture for recommendation systems.
+2507.19427	Attention and FFN serving infrastructure.
+2507.22919	Clinical trial prediction with an external classification head.
+2508.15256	Pathology anomaly detection with an auxiliary MLP.
+2508.17467	Benchmarks throughput across expert sizes and hardware.
+2509.05309	Protein sequence representations
+2509.14026	Quantum variational activations for KANs.
+2509.14136	Speech encoder architecture.
+2509.17355	Hardware reservoir computing.
+2509.17374	Image quality assessment with MLP prediction heads.
+2509.19688	Motion planner verification
+2509.21677	Formal neural verification, language models only mentioned as future scope.
+2509.23543	Single-cell transcriptomics with text embeddings
+2509.24217	Depression diagnosis uses an MLP baseline.
+2510.05761	Meme virality forecasting uses MLP baselines.
+2510.09159	Electronic health record prediction across model families.
+2510.12395	Malicious URL classification with a gated feature aggregator.
+2510.12816	Recommender uses MLP embedding layers.
+2510.17898	LoRA expert architecture mentions dense FFNs for contrast.
+2510.18895	Agent and replay architecture.
+2510.20278	Large-small model collaboration with KANs and MLP comparisons.
+2510.23203	3D human-scene contact labels via a classifier.
+2510.23323	Predictive coding network training
+2510.25013	Attention-only synthetic reasoning model has no MLP.
+2510.25557	Quantum recurrent model controlled by a classical feedforward network.
+2511.00059	Othello game moves rather than a language task.
+2511.04593	Biologically plausible Hopfield memory model
+2511.08085	Bangla authorship attribution with MLP baselines.
+2511.12101	Robotic diffusion control with an MLP backbone.
+2511.12828	Continual learning in KANs compared with standalone MLPs.
+2511.18024	Recommender system latent factors
+2511.18653	Encrypted inference configuration using MLP benchmarks.
+2511.19803	Training-example attribution evaluated on MLP benchmarks.
+2511.19997	Synthetic directionality benchmark uses an MLP control.
+2512.00539	Image forgery detection with VLM scene labeling
+2512.17250	Game input prediction with a separate MLP correction head.
+2512.19206	Quantizes outlier channels in attention KV caches only.
+2512.20635	Attention head routing and pruning with an auxiliary expander.
+2512.24440	GraphCast weather forecasting
+2601.02224	Prediction explanations for conventional time-series models.
+2601.11182	Collaborative filtering autoencoders
+2601.14961	Generic spiking network classification.
+2601.15519	Traffic forecasting with an MLP integration module.
+2601.18115	Single-unit group DRO theory rather than an LLM intervention.
+2602.00462	Visual token decoding cites a shallow connector as motivation.
+2602.01133	Spiking network training method.
+2602.02859	Grokking diagnostics on MNIST and modular addition.
+2602.07909	Sparsity concerns benchmark items and evaluation costs.
+2602.09634	Malware feature selection with MLP classification baselines.
+2602.13993	Adaptive width in image diffusion transformers.
+2602.16590	Street-view image classification with a CLIP adapter.
+2602.20531	App rating prediction with an MLP regression head.
+2602.20676	Recommendation and click-through prediction using an MLP backbone.
+2602.21442	Graph networks for algorithmic reasoning
+2602.23179	Protein sequence repeats
+2603.01914	Recurrent computation depth controlled by auxiliary MLP gates.
+2603.03988	Industrial recommendation ranking architecture.
+2603.08960	MoE inference memory and bandwidth analysis.
+2603.10261	Biological scGPT cell classification with MLP baselines.
+2603.11174	Feed-forward 3D scene reconstruction.
+2603.13299	Text-to-image diffusion interpretability.
+2603.13426	Tool selection using an MLP reranker.
+2603.13453	Cortical inspiration for ImageNet vision classifiers
+2603.15919	Image-only ViT class circuits
+2603.18046	Zero-knowledge proof cost for private inference.
+2603.20623	Virtual neurons in hardware instruction scheduling
+2603.22677	Audio quality evaluation.
+2603.24343	Deepfake audio detection.
+2603.28743	Optimizer scaling lists activation outliers as a stability diagnostic.
+2603.29211	Content ecosystem model uses a vision-language connector.
+2603.29974	Atmospheric pollution forecasting with frozen FFNs.
+2604.01619	Insect morphology annotation using VLM prompts
+2604.02945	Sparsity refers to modality selection for offloading.
+2604.06985	Clinical risk estimation with modality encoders.
+2604.07105	Feed-forward Gaussian splatting for scene reconstruction.
+2604.12167	Spiking cognitive agent.
+2604.13247	MOOC satisfaction prediction with a separate MLP.
+2604.19128	Recommendation reranking with a graph and an MLP.
+2604.19344	Quadruped locomotion policies.
+2604.20850	Corpus-specific retrieval with an external MLP reranker.
+2604.21952	Hardware acceleration overview.
+2605.01189	NEURON is a clinical system name.
+2605.01669	Prior reliability estimation for causal discovery.
+2605.04604	Quantum chemistry eigensolver with KANs.
+2605.05151	Analyses forecasting transformers for numerical time series.
+2605.05222	An auxiliary MLP gate predicts token halting.
+2605.06394	Statistical physics and neural network lecture notes
+2605.08475	Theoretical Gaussian kernel regression in constructed transformers.
+2605.09098	MLP combines MT evaluation metrics
+2605.11005	Distributed training and communication scheduling
+2605.11053	Traffic classifier uses an MLP baseline
+2605.13262	Molecular property prediction
+2605.13405	Warmstarting and scale transfer across separate model families
+2605.14966	Auxiliary MLP generates attention corrections
+2605.15675	Data attribution with auxiliary MLP benchmarks
+2605.16445	MLP classifier detects dataset membership
+2605.18814	Data attribution across model classes
+2605.19997	Wireless beam prediction
+2605.20441	Grokking comparison uses a standalone MLP
+2605.23893	Hyperparameter transfer for MoE scaling
+2605.27737	Product ratings predicted with an auxiliary MLP
+2605.30716	Pathology report generation with a visual connector
+2606.00120	Wireless channel modeling.
+2606.02463	Adapter selection via an auxiliary MLP
+2606.06834	Glioma genomics and biological neurons
+2606.15453	Expert weight prefetching and scheduling
+2606.15796	Image diffusion model circuit tracing
+2606.17579	Graph classification with an MLP backbone
+2606.18667	Neural recordings from biological visual cortex
+2606.21398	Navigation memory projection module
+2606.24506	KV and weight pool management
+2606.25010	Attention pattern learning with an MLP-Mixer baseline
+2606.27663	Auxiliary action head for robotics
+2606.29337	Video generation quantization
+2606.29341	Collaborative filtering by matrix factorization
+2606.32000	Optimization of algorithmic generalization across architectures
+2607.01313	Black-box architecture size estimation
+2607.02729	FPGA network interconnect benchmarking
+2607.02967	Neuromorphic sparse distributed memory capacity
+2607.04281	Cache freshness classifier
+2607.13466	Quantum feature augmentation benchmark
+2607.21906	Healthcare mobility prediction with MLP baseline
+2607.28637	Meme classification with MLP projection head
+2608.03741	Inference scheduling across heterogeneous devices
+2608.03769	Positional embedding helper network
+2608.04630	Wireless channel extrapolation for 6G
+2608.05303	Hardware memory traffic optimization
+2608.06417	External fact-checking classifier
+2608.09696	LLM-assisted discovery of simulated physical systems
+2608.13962	Serving architecture and memory placement
+2608.14929	Model lineage verification with an MLP benchmark
+2608.23338	Attention update localization in rerankers
+2608.25088	Decoding cortical recordings
+2608.25321	Hardware probing of deployed weights
+2608.26419	Protein sequence interpretation
+2608.26732	Graph message passing with an MLP baseline
+2608.28184	Grokking experiments in standalone perceptrons
+2609.00765	Synthetic speech fingerprint detection
+2609.02264	Multi-agent topology selector
+2609.03090	Rank analysis with MLP readout control
+2609.04645	Recommender embedding alignment with an auxiliary MLP
+2609.04781	Medical image segmentation
+2609.04793	Protein sequence modeling
+2609.13134	Hardware scheduling for heterogeneous attention systems
+2609.13534	External harmfulness classifier
+2609.15603	Medical imaging with an MLP-Mixer adapter
+2609.19183	Group consensus modeled as a stochastic neuron
+2609.23087	Architecture-level capacity scoring
+2609.23646	Product search reranker
+2609.28684	Implicit surfaces and 3D reconstruction.
+2609.35614	General optimizer with MNIST MLP benchmark
+2609.36117	Toy quadratic neuron on Gaussian mixtures
+2609.36368	Comparison of task decoders
+2609.37134	Quantum adapter benchmark
+2609.37916	Compiler and runtime benchmark
+2610.00860	Cellular arbor microscopy
+2610.04875	Diffusion decoding branch reuse
+2610.11277	Point-of-interest reranking
+2610.12495	Architecture report with an incidental MoE layer
+2610.23796	CUDA kernel optimization and KV cache quantization
+2610.31574	Visual token merger comparison
+2610.32213	Attention head dimension and long-context retrieval
+2610.35023	KV cache compression without channel interventions
+2611.05380	Visual autoregressive generation KV cache
+2611.06513	Distributed inference partitioning
+2611.09818	Protein model steering
+2611.10174	X-ray classification with an MLP report encoder
+2611.11820	Trainium hardware cores for embedding lookups
+2611.16270	Natural language inference with standalone MLP baseline
+2611.22757	Image diffusion pruning
+2611.27208	Handwritten expression recognition with standard LoRA targets
+2611.31089	Generic weight quantization benchmark
+2611.33741	Generic inference verification with projection examples
+2611.35704	Inference hardware simulator
+2611.37100	Vision-only transformer quantization
+2611.38039	Image diffusion transformer MoE conversion
+2611.39455	Auxiliary soft-token generator
+2611.40797	Diffusion transformer pruning outside language models
+2612.00713	Material estimation in visual scenes
+2612.01168	Tabular predictors
+2612.02560	Vision-only classifiers described by a VLM
+2612.04835	Time-series foundation model editing
+2612.11740	MLP stands for Machine Learning Lean Proof
+2612.14640	MLP predictor as a statistical control
+2612.16385	LLM agent edits an autonomous driving policy
+2612.20085	MLP predictor in a decision agent.
+2612.22773	Neuron pruning is one task solved by a programming system.

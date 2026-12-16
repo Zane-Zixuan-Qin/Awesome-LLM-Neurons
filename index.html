@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome LLM Neurons · Research paper index</title>
+<meta name="description" content="Search papers on neuron localization, causal interventions, interpretability and robustness in large language and multimodal models. Explore abstracts, PDFs and BibTeX.">
+<style>
+* { box-sizing:border-box }
+:root {
+  --ink:#142d45; --muted:#526577; --accent:#a44221; --rule:#d5deda;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+body { margin:0; color:var(--ink); background:#fafaf6; font:16px/1.5 "Segoe UI",Arial,sans-serif }
+main { max-width:1190px; margin:auto; padding:0 4% 38px }
+a,button { color:inherit; cursor:pointer }
+a { text-decoration:none; text-underline-offset:4px }
+button { padding:0; background:none; border:0 }
+input,select,button { font:inherit; color:inherit }
+select { cursor:pointer }
+a:hover,button:hover { color:var(--accent); text-decoration:underline }
+:focus-visible { outline:3px solid #db8157; outline-offset:3px }
+[hidden] { display:none !important }
+.line,.action { display:flex; align-items:center; gap:8px }
+.line { justify-content:space-between }
+.action { font-weight:600; line-height:1.4; white-space:nowrap }
+.icon { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0 }
+.top { border-bottom:1px solid var(--rule); padding:19px 0; font-size:14px }
+.brand { font:600 12px var(--mono); letter-spacing:.12em; text-transform:uppercase }
+.brand svg { width:30px; margin-right:4px }
+.top nav { gap:24px }
+.hero { display:grid; grid-template-columns:1fr 29%; align-items:center; padding:35px 0 33px }
+h1,h2,p { margin:0 }
+h1 { font:400 clamp(44px,5.5vw,71px)/1.06 var(--serif); letter-spacing:-.049em }
+h1 em { color:var(--accent) }
+.hero p { max-width:590px; font-size:17px; color:var(--muted); margin-top:13px; text-wrap:pretty }
+.network { width:100%; max-height:142px }
+form { display:grid; grid-template-columns:minmax(0,1fr) auto auto; border:1px solid #9dafb6; border-radius:8px; background:white; box-shadow:0 2px 3px #142d4506; padding:0 5px }
+.query { display:flex; align-items:center; padding:0 14px; gap:13px }
+.query .icon { width:21px; height:21px }
+input { width:100%; min-width:0; height:56px; padding:0; background:white; border:none }
+input::placeholder { color:#677988; opacity:1 }
+input:focus-visible { outline:none }
+form:focus-within { border-color:var(--ink); box-shadow:0 0 0 2px #142d4518 }
+kbd { font:14px var(--mono); border:1px solid var(--rule); border-radius:4px; color:var(--muted); padding:3px 7px }
+select { background:transparent; font-size:14px; font-weight:600; border:none; min-width:0; padding-right:4px }
+form select { height:30px; align-self:center; border-left:1px solid var(--rule); padding-left:16px; margin-right:13px }
+#topic { max-width:min(25vw,295px) }
+.bar { margin-top:22px; padding:0 0 14px; flex-wrap:wrap; border-bottom:1.5px solid var(--ink); font-size:14px }
+.total { font:600 14px var(--mono); letter-spacing:-.02em }
+.bar .line { gap:16px }
+#clear { color:var(--accent); font-weight:600 }
+.sort { display:flex; align-items:baseline; gap:5px; color:var(--muted) }
+.sort select { color:var(--ink) }
+article { padding:23px 0 21px; display:grid; grid-template-columns:137px minmax(0,1fr); gap:12px 22px; border-bottom:1px solid var(--rule) }
+.meta { font:13px/1.65 var(--mono); padding-top:4px; display:flex; align-items:flex-start; flex-direction:column; gap:4px }
+time { font-weight:600 }
+.id { color:var(--muted) }
+.id .icon { width:13px; height:13px; vertical-align:middle }
+h2 { font:400 25px/1.22 var(--serif); letter-spacing:-.017em; overflow-wrap:anywhere; text-wrap:pretty }
+.authors { font-size:15px; color:var(--muted); margin-top:6px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.open .authors { white-space:normal; overflow-wrap:anywhere }
+.tools,.abstract { grid-column:2 }
+.tools,.tags,.options { display:flex; gap:8px; align-items:center; flex-wrap:wrap }
+.tools { justify-content:space-between; gap:12px; font-size:13px }
+.options { gap:17px }
+.options .action { gap:5px }
+.options .icon { width:15px; height:15px }
+.open .expand .icon { transform:rotate(180deg) }
+.open .expand { color:var(--accent) }
+.tag { background:#e9efed; color:#2c5656; font-size:12px; font-weight:600; line-height:1.4; padding:4px 8px; border-radius:4px; text-align:left }
+.tag[aria-pressed="true"] { background:#255452; color:white }
+.abstract { font-size:16px; line-height:1.65; max-width:80ch; overflow-wrap:anywhere }
+.abstract p { margin-bottom:9px }
+.record { color:var(--accent); font-weight:600; font-size:14px }
+.categories { font:13px var(--mono); margin-left:14px; color:var(--muted) }
+#message { text-align:center; padding:50px 10px; color:var(--muted) }
+#pages { margin-top:22px; font-size:14px }
+#pages button { border:1px solid #becccf; border-radius:5px; background:white; padding:7px 15px; font-weight:600 }
+button:disabled { opacity:.4; cursor:default; color:inherit; text-decoration:none }
+footer { font-size:13px; color:var(--muted); padding-top:34px }
+footer a { text-decoration:underline }
+#notice { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--ink); color:white; border-radius:6px; padding:10px 18px; font-size:14px; width:max-content; max-width:90vw }
+#notice:empty { display:none }
+@media (max-width:860px) {
+  .hero { grid-template-columns:1fr 23% }
+  .hero p { font-size:16px }
+  article { grid-template-columns:118px minmax(0,1fr); column-gap:16px }
+  .tools { flex-direction:column; align-items:flex-start }
+  kbd { display:none }
+  .query { gap:8px; padding:0 8px }
+}
+@media (max-width:680px) {
+  main { padding:0 5% 28px }
+  .top { font-size:13px; padding:14px 0 }
+  .brand { font-size:10px; letter-spacing:.08em; gap:2px }
+  .brand svg { width:24px }
+  .top nav { gap:13px }
+  .top .action { gap:4px }
+  .top .icon { width:14px }
+  .wide,.network,.sort span { display:none }
+  .hero { display:block; padding:24px 0 20px }
+  h1 { font-size:clamp(35px,8.5vw,52px); text-wrap:balance }
+  .hero p { font-size:15px; margin-top:10px }
+  form { grid-template-columns:minmax(0,1fr) auto }
+  .query { grid-column:1/-1; border-bottom:1px solid var(--rule) }
+  .query input { height:47px; font-size:15px }
+  .query .icon { width:17px }
+  form select { height:29px; margin:7px 9px; padding-left:9px }
+  #topic { max-width:100%; border:none; padding-left:0 }
+  .bar { margin-top:17px; padding-bottom:12px; gap:10px; font-size:13px }
+  .bar .line { gap:10px }
+  .total,.sort select { font-size:13px }
+  article { display:block; padding:18px 0 }
+  .meta { flex-direction:row; padding:0; align-items:center; gap:14px; margin-bottom:6px; font-size:12px }
+  h2 { font-size:22px }
+  .authors { font-size:14px }
+  .options { gap:16px }
+  .tools,.abstract { margin-top:11px }
+  .abstract { font-size:15px }
+  #pages button { padding:7px 10px }
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="external" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10"/></symbol>
+  <symbol id="copy" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="11" rx="2"/><path d="M12 4V3a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v7a1 1 0 0 0 1 1h1"/></symbol>
+</svg>
+<main>
+  <header class="top line">
+    <div class="brand line">
+      <svg viewBox="0 0 32 30" aria-hidden="true"><path d="M4 6 16 15 4 24M16 15 28 6M16 15 28 24" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="4" cy="6" r="3"/><circle cx="4" cy="24" r="3"/><circle cx="28" cy="6" r="3"/><circle cx="28" cy="24" r="3"/></g><circle cx="16" cy="15" r="5" fill="#bd542d"/></svg>
+      Paper index
+    </div>
+    <nav class="line" aria-label="Resources">
+      <a class="action" href="https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons">GitHub <svg aria-hidden="true" class="icon"><use href="#external"/></svg></a>
+      <a class="action" href="./references.bib" download><svg aria-hidden="true" class="icon" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M3 14v3h14v-3"/></svg><span>BibTeX<span class="wide"> library</span></span></a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div>
+      <h1>Awesome LLM <em>Neurons</em></h1>
+      <p>Explore arXiv papers on the role of individual neurons in large language models and multimodal models.</p>
+    </div>
+    <svg aria-hidden="true" class="network" viewBox="0 0 300 144">
+      <defs>
+        <g id="strand" fill="none" stroke="#9bb0ba" stroke-width=".85">
+          <path d="M8 72C62 72 43 12 99 12S143 72 201 72 240 38 292 38"/>
+          <path d="M8 38C62 38 43 42 99 42S143 102 201 102 240 72 292 72"/>
+          <path d="M8 106C62 106 43 72 99 72S143 12 201 12 240 38 292 38"/>
+          <path d="M8 38C62 38 43 102 99 102S143 42 201 42 240 106 292 106"/>
+          <path d="M8 72C62 72 43 42 99 42S143 42 201 42 240 72 292 72"/>
+        </g>
+        <g id="nodes" fill="#fafaf6" stroke="#315671" stroke-width="1.5">
+          <circle cx="8" cy="38" r="3"/><circle cx="8" cy="72" r="3"/><circle cx="8" cy="106" r="3"/>
+          <circle cx="99" cy="12" r="4"/><circle cx="99" cy="42" r="4"/><circle cx="99" cy="72" r="4"/><circle cx="99" cy="102" r="4"/><circle cx="99" cy="132" r="4"/>
+        </g>
+      </defs>
+      <use href="#strand"/><use href="#strand" transform="translate(0 144) scale(1 -1)"/>
+      <path d="M8 72C62 72 43 102 99 102S143 42 201 42 240 72 292 72" fill="none" stroke="#bd542d" stroke-width="2"/>
+      <use href="#nodes"/><use href="#nodes" transform="translate(300 0) scale(-1 1)"/>
+      <g fill="#bd542d" stroke="#fafaf6" stroke-width="2"><circle cx="99" cy="102" r="6.5"/><circle cx="201" cy="42" r="6.5"/></g>
+    </svg>
+  </section>
+  <form role="search">
+    <label class="query">
+      <svg aria-hidden="true" class="icon" viewBox="0 0 20 20"><circle cx="8" cy="8" r="6.5"/><path d="m13 13 5 5"/></svg>
+      <input id="q" type="search" aria-label="Search titles, authors, abstracts, topics and arXiv IDs" placeholder="Search titles, authors, abstracts or IDs" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+    <select id="year" aria-label="Submission year"><option value="">All years</option></select>
+  </form>
+  <div class="bar line">
+    <div class="line">
+      <span id="count" class="total" role="status"></span>
+      <button id="clear" hidden>Clear filters</button>
+    </div>
+    <div class="line">
+      <button class="action" id="share" aria-label="Copy link to this search"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><path d="m7 13 6-6M8 6l2-2c5-5 11 1 6 6l-2 2M12 14l-2 2c-5 5-11-1-6-6l2-2"/></svg><span class="wide">Copy link</span></button>
+      <label class="sort"><span>Sort by</span><select id="sort" aria-label="Sort by"><option value="">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+    </div>
+  </div>
+  <p id="message" role="status">Loading papers…</p>
+  <div id="results"></div>
+  <nav class="line" id="pages" aria-label="Pagination" hidden><button id="prev">Previous</button><span></span><button id="next">Next</button></nav>
+  <footer>Dates refer to the first arXiv submission. Topic labels are assigned automatically. <a href="archive.html">Monthly archive</a> · <a href="https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons#readme">About this collection</a></footer>
+  <div id="notice" role="status"></div>
+</main>
+<template id="entry">
+  <article>
+    <div class="meta">
+      <time></time>
+      <a class="id" title="View on arXiv"><span></span> <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    </div>
+    <div>
+      <h2><a></a></h2>
+      <p class="authors"></p>
+    </div>
+    <div class="tools">
+      <div class="tags"></div>
+      <div class="options">
+        <button class="action expand" aria-expanded="false">Abstract <svg aria-hidden="true" class="icon" viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
+        <a class="action pdf">PDF <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        <button class="action bib"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button>
+      </div>
+    </div>
+    <div class="abstract" hidden>
+      <p></p>
+      <a class="record">Monthly record ↗</a><span class="categories"></span>
+    </div>
+  </article>
+</template>
+<script type="module">
+const el = id => document.getElementById(id);
+const controls = ['q','topic','year','sort'].map(el);
+const [query, topic, year, sort] = controls;
+const params = new URLSearchParams(location.search);
+const pageSize = 25;
+const formatDate = new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'short', year:'numeric', timeZone:'UTC' });
+const normalize = text => text.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[-_]/g,' ');
+let noticeTimer;
+function notify(message) {
+  clearTimeout(noticeTimer);
+  el('notice').textContent = message;
+  noticeTimer = setTimeout(() => el('notice').textContent = '', 2600);
+}
+async function copy(value, label) {
+  try {
+    await navigator.clipboard.writeText(value);
+    notify(label + ' copied');
+  } catch (error) {
+    notify('Clipboard unavailable. Check browser permissions.');
+    throw error;
+  }
+}
+async function get(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(path + ' returned HTTP ' + res.status);
+  return res;
+}
+function makeEntry(paper, bib) {
+  const a = el('entry').content.firstElementChild.cloneNode(true);
+  const find = selector => a.querySelector(selector);
+  const id = paper.id.replaceAll('.','');
+  find('time').dateTime = paper.date;
+  find('time').textContent = formatDate.format(new Date(paper.date));
+  find('.id span').textContent = paper.id;
+  find('.id').href = find('h2 a').href = 'https://arxiv.org/abs/' + paper.id;
+  find('h2 a').textContent = paper.title;
+  find('.authors').textContent = paper.authors.join(', ');
+  find('.pdf').href = 'https://arxiv.org/pdf/' + paper.id;
+  find('.bib').onclick = () => copy(bib, 'BibTeX');
+  const detail = find('.abstract');
+  detail.id = 'abstract-' + id;
+  const expand = find('.expand');
+  expand.setAttribute('aria-controls', detail.id);
+  expand.onclick = () => {
+    detail.hidden = !detail.hidden;
+    a.classList.toggle('open', !detail.hidden);
+    expand.setAttribute('aria-expanded', !detail.hidden);
+  };
+  find('.abstract p').textContent = paper.abstract;
+  find('.record').href = paper.date.slice(0,7) + '.html#p-' + id;
+  find('.categories').textContent = paper.categories.join(' · ');
+  for (const name of paper.topics) {
+    const tag = document.createElement('button');
+    tag.className = 'tag';
+    tag.textContent = name;
+    tag.setAttribute('aria-pressed', topic.value === name);
+    tag.onclick = () => {
+      topic.value = topic.value === name ? '' : name;
+      topic.dispatchEvent(new Event('change'));
+      document.querySelector('form').scrollIntoView({block:'nearest'});
+    };
+    find('.tags').append(tag);
+  }
+  return a;
+}
+async function start() {
+  const [papers, bib] = await Promise.all([
+    get('./papers.json').then(res => res.json()),
+    get('./references.bib').then(res => res.text())
+  ]);
+  const records = new Map(bib.trim().split(/\n(?=@)/).map(block => {
+    const key = block.match(/^@\w+\{(arxiv\d+),/)[1];
+    return [key, block.trim()];
+  }));
+  for (const paper of papers) {
+    paper.bib = records.get('arxiv' + paper.id.replaceAll('.',''));
+    if (!paper.bib) throw new Error('Missing BibTeX for ' + paper.id);
+    paper.search = normalize([paper.title, ...paper.authors, paper.abstract, ...paper.topics, ...paper.categories, 'arXiv:' + paper.id].join(' '));
+  }
+  for (const t of [...new Set(papers.flatMap(p => p.topics))].sort()) topic.add(new Option(t,t));
+  for (const y of [...new Set(papers.map(p => p.date.slice(0,4)))].sort().reverse()) year.add(new Option(y,y));
+  for (const c of controls) {
+    const v = params.get(c.id);
+    if (v && (c === query || [...c.options].some(opt => opt.value === v))) c.value = v;
+  }
+  function render(requestedPage = 1) {
+    const words = normalize(query.value).split(/\s+/).filter(Boolean);
+    const list = papers.filter(p => p.date.startsWith(year.value)
+      && (!topic.value || p.topics.includes(topic.value))
+      && words.every(w => p.search.includes(w)));
+    if (sort.value === 'oldest') list.reverse();
+    if (sort.value === 'title') list.sort((a,b) => a.title.localeCompare(b.title,'en'));
+    const last = Math.ceil(list.length / pageSize);
+    const page = Math.max(1, Math.min(requestedPage,last));
+    const start = (page - 1) * pageSize;
+    const filtered = Boolean(query.value || topic.value || year.value);
+    el('count').textContent = (filtered ? list.length + ' of ' : '') + papers.length + (papers.length === 1 ? ' paper' : ' papers');
+    el('clear').hidden = !filtered;
+    el('message').hidden = list.length > 0;
+    el('message').textContent = 'No matching papers. Try fewer keywords or clear the filters.';
+    el('results').replaceChildren(...list.slice(start,start + pageSize).map(p => makeEntry(p,p.bib)));
+    el('pages').hidden = last <= 1;
+    el('pages').querySelector('span').textContent = 'Page ' + page + ' of ' + last;
+    el('prev').disabled = page === 1;
+    el('next').disabled = page === last;
+    for (const [id, step] of [['prev',-1],['next',1]]) {
+      el(id).onclick = () => {
+        render(page + step);
+        document.querySelector('form').scrollIntoView();
+      };
+    }
+    const url = new URL(location.pathname,location.origin);
+    for (const c of controls) if (c.value) url.searchParams.set(c.id,c.value);
+    if (page > 1) url.searchParams.set('page',page);
+    history.replaceState(null,'',url);
+  }
+  document.querySelector('form').onsubmit = e => e.preventDefault();
+  for (const c of controls) c.addEventListener(c === query ? 'input' : 'change', () => render());
+  el('clear').onclick = () => { query.value = topic.value = year.value = ''; render(); query.focus(); };
+  el('share').onclick = () => copy(location.href,'Search link');
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && !controls.includes(e.target) && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      query.focus();
+    }
+  });
+  render(/^\d+$/.test(params.get('page')) ? Number(params.get('page')) : 1);
+}
+start().catch(error => {
+  el('message').hidden = false;
+  el('message').textContent = 'Could not load the collection. ' + error.message;
+  throw error;
+});
+</script>
+</body>
+</html>
