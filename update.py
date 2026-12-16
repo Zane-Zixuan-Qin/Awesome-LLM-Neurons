@@ -13,6 +13,17 @@ from scope import classify
 SITE = "https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/"
 REPO = "https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons"
 DATA = Path("papers.json")
+PROCEEDINGS = {
+    "2510.10238": {
+        "venue": "ICLR",
+        "booktitle": "International Conference on Learning Representations",
+        "year": 2026,
+        "volume": 2026,
+        "pages": "155536--155564",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fba326de14793ec69b34f5dd8bff205a-Abstract-Conference.html",
+        "bibtex": "https://proceedings.iclr.cc/paper_files/paper/10126-/bibtex",
+    },
+}
 
 
 def collect(records):
@@ -37,15 +48,30 @@ def bibtex(p):
     aid = p["id"]
     title = re.sub(r"(?<!\\)([&%#])", r"\\\1", p["title"])
     authors = " and ".join(p["authors"]).replace("&", r"\&")
+    kind = "misc"
+    year = p["date"][:4]
+    url = f"https://arxiv.org/abs/{aid}"
+    publication = ""
+    if aid in PROCEEDINGS:
+        conf = PROCEEDINGS[aid]
+        kind = "inproceedings"
+        year = conf["year"]
+        url = conf["url"]
+        publication = (
+            f"  booktitle = {{{conf['booktitle']}}},\n"
+            f"  volume = {{{conf['volume']}}},\n"
+            f"  pages = {{{conf['pages']}}},\n"
+        )
     return (
-        "@misc{arxiv" + aid.replace(".", "") + ",\n"
+        f"@{kind}{{arxiv{aid.replace('.', '')},\n"
         f"  title = {{{{{title}}}}},\n"
         f"  author = {{{authors}}},\n"
-        f"  year = {{{p['date'][:4]}}},\n"
+        f"{publication}"
+        f"  year = {{{year}}},\n"
         f"  eprint = {{{aid}}},\n"
         "  archivePrefix = {arXiv},\n"
         f"  primaryClass = {{{p['categories'][0]}}},\n"
-        f"  url = {{https://arxiv.org/abs/{aid}}}\n"
+        f"  url = {{{url}}}\n"
         "}"
     )
 
@@ -56,12 +82,16 @@ def md(text):
 
 def entry(p):
     aid = p["id"]
+    citation = f"[BibTeX](https://arxiv.org/bibtex/{aid})"
+    if aid in PROCEEDINGS:
+        conf = PROCEEDINGS[aid]
+        citation = f"[{conf['venue']} {conf['year']}]({conf['url']}) · [Conference BibTeX]({conf['bibtex']}) · [arXiv BibTeX](https://arxiv.org/bibtex/{aid})"
     return f"""<a id="p-{aid.replace('.', '')}"></a>
 ## {md(p['title'])}
 
 {md(', '.join(p['authors']))}
 
-{p['date']} · [arXiv:{aid}](https://arxiv.org/abs/{aid}) · [PDF](https://arxiv.org/pdf/{aid}) · [BibTeX](https://arxiv.org/bibtex/{aid}) · {", ".join(p['categories'])}
+{p['date']} · [arXiv:{aid}](https://arxiv.org/abs/{aid}) · [PDF](https://arxiv.org/pdf/{aid}) · {citation} · {", ".join(p['categories'])}
 
 **{' · '.join(p['topics'])}**
 
@@ -87,7 +117,7 @@ def render(papers):
         archive.append(f"**{year}**\n\n" + " · ".join(links))
     intro = f"""# Awesome LLM Neurons
 
-An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity.
+An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity. To compare approaches, see [LLM neuron localization: methods and evidence](https://zane-zixuan-qin.github.io/The-Achilles-Heel-of-LLMs/llm-neuron-localization/).
 
 **[Search {len(papers):,} papers]({SITE})** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status]({REPO}/actions/workflows/daily.yml)
 

@@ -1,6 +1,6 @@
 # Awesome LLM Neurons
 
-An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity.
+An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity. To compare approaches, see [LLM neuron localization: methods and evidence](https://zane-zixuan-qin.github.io/The-Achilles-Heel-of-LLMs/llm-neuron-localization/).
 
 **[Search 1,213 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
 
@@ -63,7 +63,9 @@ This collection covers neurons in language and multimodal models, including work
 
 ## Using the data
 
-Each [JSON](papers.json) record includes the arXiv ID and version, first submission date, title, ordered author names, full abstract, original arXiv categories and automatic topic labels. The canonical abstract and PDF URLs are `https://arxiv.org/abs/{id}` and `https://arxiv.org/pdf/{id}`. [BibTeX](references.bib) cites the arXiv versions. Check for a published version before citing.
+Each [JSON](papers.json) record includes the arXiv ID and version, first submission date, title, ordered author names, full abstract, original arXiv categories and automatic topic labels. The canonical abstract and PDF URLs are `https://arxiv.org/abs/{id}` and `https://arxiv.org/pdf/{id}`.
+
+The [BibTeX library](references.bib) and **Copy BibTeX** cite the conference paper when its proceedings entry has been [verified](update.py). The monthly archive links to that entry alongside the preprint. Both citation formats keep the arXiv ID in `eprint` and use the same key, such as `arxiv251010238`. For other records, the library cites the preprint. Check for a published version before citing.
 
 From the repository root, run `python update.py` with Python 3.12 or newer to fetch recent submissions and regenerate the index. For a historical rebuild, use `python update.py --snapshot /path/to/arxiv.zip`, then run `python update.py` to catch up. The ZIP must contain `arxiv-metadata-oai-snapshot.json`. Run `python publish.py` to prepare the searchable site and static archives in `_site/`.
 

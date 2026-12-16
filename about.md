@@ -9,7 +9,9 @@ This collection covers neurons in language and multimodal models, including work
 
 ## Using the data
 
-Each [JSON](papers.json) record includes the arXiv ID and version, first submission date, title, ordered author names, full abstract, original arXiv categories and automatic topic labels. The canonical abstract and PDF URLs are `https://arxiv.org/abs/{id}` and `https://arxiv.org/pdf/{id}`. [BibTeX](references.bib) cites the arXiv versions. Check for a published version before citing.
+Each [JSON](papers.json) record includes the arXiv ID and version, first submission date, title, ordered author names, full abstract, original arXiv categories and automatic topic labels. The canonical abstract and PDF URLs are `https://arxiv.org/abs/{id}` and `https://arxiv.org/pdf/{id}`.
+
+The [BibTeX library](references.bib) and **Copy BibTeX** cite the conference paper when its proceedings entry has been [verified](update.py). The monthly archive links to that entry alongside the preprint. Both citation formats keep the arXiv ID in `eprint` and use the same key, such as `arxiv251010238`. For other records, the library cites the preprint. Check for a published version before citing.
 
 From the repository root, run `python update.py` with Python 3.12 or newer to fetch recent submissions and regenerate the index. For a historical rebuild, use `python update.py --snapshot /path/to/arxiv.zip`, then run `python update.py` to catch up. The ZIP must contain `arxiv-metadata-oai-snapshot.json`. Run `python publish.py` to prepare the searchable site and static archives in `_site/`.
 
