@@ -2,12 +2,15 @@
 
 An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity. To compare approaches, see [LLM neuron localization: methods and evidence](https://zane-zixuan-qin.github.io/The-Achilles-Heel-of-LLMs/llm-neuron-localization/).
 
-**[Search 1,218 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
+**[Search 1,222 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
 
-First submissions from **2024-12-16** onward. Latest matching submission **2026-12-16**. All dates are UTC.
+First submissions from **2024-12-16** onward. Latest matching submission **2026-12-17**. All dates are UTC.
 
 ## Latest papers
 
+- 2026-12-17 · [Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M](https://arxiv.org/abs/2612.28787) · [PDF](https://arxiv.org/pdf/2612.28787)
+- 2026-12-16 · [Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior](https://arxiv.org/abs/2612.27328) · [PDF](https://arxiv.org/pdf/2612.27328)
+- 2026-12-16 · [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) · [PDF](https://arxiv.org/pdf/2612.27282)
 - 2026-12-16 · [On Second Thought: Refusal Recovery in Looped Language Models](https://arxiv.org/abs/2612.26922) · [PDF](https://arxiv.org/pdf/2612.26922)
 - 2026-12-16 · [PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving](https://arxiv.org/abs/2612.26609) · [PDF](https://arxiv.org/pdf/2612.26609)
 - 2026-12-16 · [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979) · [PDF](https://arxiv.org/pdf/2612.25979)
@@ -15,22 +18,19 @@ First submissions from **2024-12-16** onward. Latest matching submission **2026-
 - 2026-12-16 · [Numeral Base Determines the Fourier Features of Language Models](https://arxiv.org/abs/2612.25743) · [PDF](https://arxiv.org/pdf/2612.25743)
 - 2026-12-15 · [Extracting Task-Specific Submodels from Large Language Models at the Neuron Level](https://arxiv.org/abs/2612.24055) · [PDF](https://arxiv.org/pdf/2612.24055)
 - 2026-12-15 · [A Gated MLP Is a Mixture of Rank-1 Experts](https://arxiv.org/abs/2612.23584) · [PDF](https://arxiv.org/pdf/2612.23584)
-- 2026-12-15 · [How Far Can Associative Learning Take a Pretrained Language Model?](https://arxiv.org/abs/2612.23547) · [PDF](https://arxiv.org/pdf/2612.23547)
-- 2026-12-14 · [Aphasia-informed lesions and relearning in large language models](https://arxiv.org/abs/2612.21873) · [PDF](https://arxiv.org/pdf/2612.21873)
-- 2026-12-14 · [Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs](https://arxiv.org/abs/2612.21710) · [PDF](https://arxiv.org/pdf/2612.21710)
 
 ## Browse by topic
 
 | Topic | Papers |
 | --- | ---: |
-| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 593 |
-| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 554 |
-| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 458 |
-| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 402 |
+| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 594 |
+| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 557 |
+| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 460 |
+| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 403 |
 | [Reasoning & skills](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Reasoning%20%26%20skills) | 283 |
 | [Ablation & robustness](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Ablation%20%26%20robustness) | 275 |
 | [Knowledge & editing](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Knowledge%20%26%20editing) | 250 |
-| [Safety & alignment](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Safety%20%26%20alignment) | 193 |
+| [Safety & alignment](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Safety%20%26%20alignment) | 194 |
 | [Multimodal models](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multimodal%20models) | 174 |
 | [Activation outliers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Activation%20outliers) | 159 |
 | [Multilinguality](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multilinguality) | 70 |
@@ -42,7 +42,7 @@ Each paper can have several topic labels. Counts overlap.
 
 **2026**
 
-[2026-12 (51)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
+[2026-12 (55)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
 
 **2025**
 
