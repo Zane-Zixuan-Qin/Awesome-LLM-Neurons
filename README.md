@@ -2,37 +2,37 @@
 
 An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity. To compare approaches, see [LLM neuron localization: methods and evidence](https://zane-zixuan-qin.github.io/The-Achilles-Heel-of-LLMs/llm-neuron-localization/).
 
-**[Search 1,239 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
+**[Search 1,243 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
 
-First submissions from **2024-12-16** onward. Latest matching submission **2026-12-22**. All dates are UTC.
+First submissions from **2024-12-16** onward. Latest matching submission **2026-12-23**. All dates are UTC.
 
 ## Latest papers
 
+- 2026-12-23 · [SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution](https://arxiv.org/abs/2612.38845) · [PDF](https://arxiv.org/pdf/2612.38845)
+- 2026-12-23 · [Steering Biased Neurons in Vision-Language Models across Multiple Tasks](https://arxiv.org/abs/2612.38784) · [PDF](https://arxiv.org/pdf/2612.38784)
+- 2026-12-23 · [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535) · [PDF](https://arxiv.org/pdf/2612.38535)
+- 2026-12-22 · [AutoKernel: Crossing the Opaque Custom-Call Wall via HLO-Boundary-Aware Bi-Level Optimization on Cloud TPU v7x](https://arxiv.org/abs/2612.38023) · [PDF](https://arxiv.org/pdf/2612.38023)
 - 2026-12-22 · [What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation](https://arxiv.org/abs/2612.37213) · [PDF](https://arxiv.org/pdf/2612.37213)
 - 2026-12-22 · [Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability](https://arxiv.org/abs/2612.36559) · [PDF](https://arxiv.org/pdf/2612.36559)
 - 2026-12-22 · [Many-to-Many Sparse Routing between Interpretable Features](https://arxiv.org/abs/2612.36334) · [PDF](https://arxiv.org/pdf/2612.36334)
 - 2026-12-22 · [Confidence Has Parts: The Circuit Components Behind Verbalised Confidence in LLMs](https://arxiv.org/abs/2612.36174) · [PDF](https://arxiv.org/pdf/2612.36174)
 - 2026-12-22 · [Do Neurons Stay Clean When a Language Model Becomes a Retriever?](https://arxiv.org/abs/2612.36120) · [PDF](https://arxiv.org/pdf/2612.36120)
 - 2026-12-21 · [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](https://arxiv.org/abs/2612.35501) · [PDF](https://arxiv.org/pdf/2612.35501)
-- 2026-12-21 · [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079) · [PDF](https://arxiv.org/pdf/2612.34079)
-- 2026-12-21 · [Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models](https://arxiv.org/abs/2612.33897) · [PDF](https://arxiv.org/pdf/2612.33897)
-- 2026-12-20 · [A Scalable Optical Computing Architecture for Large Language Model Inference](https://arxiv.org/abs/2612.33469) · [PDF](https://arxiv.org/pdf/2612.33469)
-- 2026-12-20 · [When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models](https://arxiv.org/abs/2612.33343) · [PDF](https://arxiv.org/pdf/2612.33343)
 
 ## Browse by topic
 
 | Topic | Papers |
 | --- | ---: |
-| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 601 |
-| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 567 |
-| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 469 |
-| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 406 |
-| [Reasoning & skills](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Reasoning%20%26%20skills) | 289 |
-| [Ablation & robustness](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Ablation%20%26%20robustness) | 275 |
+| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 605 |
+| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 569 |
+| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 470 |
+| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 407 |
+| [Reasoning & skills](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Reasoning%20%26%20skills) | 290 |
+| [Ablation & robustness](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Ablation%20%26%20robustness) | 276 |
 | [Knowledge & editing](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Knowledge%20%26%20editing) | 253 |
 | [Safety & alignment](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Safety%20%26%20alignment) | 197 |
-| [Multimodal models](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multimodal%20models) | 175 |
-| [Activation outliers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Activation%20outliers) | 160 |
+| [Multimodal models](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multimodal%20models) | 176 |
+| [Activation outliers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Activation%20outliers) | 161 |
 | [Multilinguality](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multilinguality) | 70 |
 | [Critical neurons](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Critical%20neurons) | 43 |
 
@@ -42,7 +42,7 @@ Each paper can have several topic labels. Counts overlap.
 
 **2026**
 
-[2026-12 (72)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
+[2026-12 (76)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
 
 **2025**
 
