@@ -2,35 +2,35 @@
 
 An open reading list on individual neurons and related mechanisms in large language models and multimodal LLMs. Explore how researchers locate neurons, test causal effects and study knowledge, reasoning, multilinguality, safety, activation outliers and sparsity. To compare approaches, see [LLM neuron localization: methods and evidence](https://zane-zixuan-qin.github.io/The-Achilles-Heel-of-LLMs/llm-neuron-localization/).
 
-**[Search 1,262 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
+**[Search 1,268 papers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/)** · [BibTeX library](references.bib) · [JSON dataset](papers.json) · [Daily update status](https://github.com/Zane-Zixuan-Qin/Awesome-LLM-Neurons/actions/workflows/daily.yml)
 
-First submissions from **2024-12-16** onward. Latest matching submission **2026-12-28**. All dates are UTC.
+First submissions from **2024-12-16** onward. Latest matching submission **2026-12-30**. All dates are UTC.
 
 ## Latest papers
 
+- 2026-12-30 · [Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries](https://arxiv.org/abs/2612.48674) · [PDF](https://arxiv.org/pdf/2612.48674)
+- 2026-12-30 · [Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](https://arxiv.org/abs/2612.47920) · [PDF](https://arxiv.org/pdf/2612.47920)
+- 2026-12-29 · [Causal Mask in One Neuron](https://arxiv.org/abs/2612.47381) · [PDF](https://arxiv.org/pdf/2612.47381)
+- 2026-12-29 · [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) · [PDF](https://arxiv.org/pdf/2612.46094)
+- 2026-12-29 · [TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](https://arxiv.org/abs/2612.45839) · [PDF](https://arxiv.org/pdf/2612.45839)
 - 2026-12-28 · [What a Compressed Model Reveals About Its Owner's Private Data](https://arxiv.org/abs/2612.45198) · [PDF](https://arxiv.org/pdf/2612.45198)
 - 2026-12-28 · [There's Something Inside Me: Racing Through a Spiking Language Model](https://arxiv.org/abs/2612.45098) · [PDF](https://arxiv.org/pdf/2612.45098)
 - 2026-12-28 · [Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers](https://arxiv.org/abs/2612.45097) · [PDF](https://arxiv.org/pdf/2612.45097)
 - 2026-12-28 · [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023) · [PDF](https://arxiv.org/pdf/2612.45023)
 - 2026-12-28 · [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](https://arxiv.org/abs/2612.44586) · [PDF](https://arxiv.org/pdf/2612.44586)
-- 2026-12-28 · [Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training](https://arxiv.org/abs/2612.44577) · [PDF](https://arxiv.org/pdf/2612.44577)
-- 2026-12-28 · [PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models](https://arxiv.org/abs/2612.44529) · [PDF](https://arxiv.org/pdf/2612.44529)
-- 2026-12-27 · [Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal](https://arxiv.org/abs/2612.43177) · [PDF](https://arxiv.org/pdf/2612.43177)
-- 2026-12-27 · [Synthetic Lethality in Language Models](https://arxiv.org/abs/2612.43095) · [PDF](https://arxiv.org/pdf/2612.43095)
-- 2026-12-26 · [Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002) · [PDF](https://arxiv.org/pdf/2612.43002)
 
 ## Browse by topic
 
 | Topic | Papers |
 | --- | ---: |
-| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 616 |
-| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 577 |
-| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 475 |
-| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 412 |
-| [Reasoning & skills](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Reasoning%20%26%20skills) | 293 |
+| [Pruning & sparsity](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Pruning%20%26%20sparsity) | 620 |
+| [MLP & FFN mechanisms](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=MLP%20%26%20FFN%20mechanisms) | 581 |
+| [Localization & steering](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Localization%20%26%20steering) | 476 |
+| [Neuron representations](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Neuron%20representations) | 414 |
+| [Reasoning & skills](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Reasoning%20%26%20skills) | 295 |
 | [Ablation & robustness](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Ablation%20%26%20robustness) | 279 |
 | [Knowledge & editing](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Knowledge%20%26%20editing) | 257 |
-| [Safety & alignment](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Safety%20%26%20alignment) | 198 |
+| [Safety & alignment](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Safety%20%26%20alignment) | 199 |
 | [Multimodal models](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multimodal%20models) | 178 |
 | [Activation outliers](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Activation%20outliers) | 163 |
 | [Multilinguality](https://zane-zixuan-qin.github.io/Awesome-LLM-Neurons/?topic=Multilinguality) | 71 |
@@ -42,7 +42,7 @@ Each paper can have several topic labels. Counts overlap.
 
 **2026**
 
-[2026-12 (95)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
+[2026-12 (101)](papers/2026-12.md) · [2026-11 (73)](papers/2026-11.md) · [2026-10 (86)](papers/2026-10.md) · [2026-09 (75)](papers/2026-09.md) · [2026-08 (61)](papers/2026-08.md) · [2026-07 (52)](papers/2026-07.md) · [2026-06 (73)](papers/2026-06.md) · [2026-05 (76)](papers/2026-05.md) · [2026-04 (67)](papers/2026-04.md) · [2026-03 (46)](papers/2026-03.md) · [2026-02 (54)](papers/2026-02.md) · [2026-01 (44)](papers/2026-01.md)
 
 **2025**
 
